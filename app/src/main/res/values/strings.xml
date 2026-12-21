@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">Jarvis AI</string>
+    <string name="accessibility_service_label">Jarvis Screen &amp; Voice Control</string>
+    <string name="accessibility_service_description">Allows Jarvis AI to read on-screen text aloud on your request and execute voice navigation commands like Back, Home, Scroll, Tap, and Screenshot.</string>
+    <string name="nav_hud">HUD</string>
+    <string name="nav_commands">Systems</string>
+    <string name="nav_blueprint">Schematics</string>
+    <string name="hud_subtitle">STARK MARK-VII // TACTICAL NEURAL HUD</string>
+    <string name="mic_permission_rationale">Microphone access lets J.A.R.V.I.S. listen to Hindi and English voice commands.</string>
+    <string name="grant_mic_permission">Enable Mic</string>
+    <string name="accessibility_rationale">Enable Jarvis Screen &amp; Voice Control in Android Accessibility Settings to unlock screen reading, auto-typing, cross-app control, and floating voice orb.</string>
+    <string name="enable_accessibility">Open Settings</string>
+    <string name="input_placeholder_hindi">&gt; डायरेक्टिव बोलें या टाइप करें (फोटो, गाना, Maps)…</string>
+    <string name="input_placeholder_english">&gt; Enter J.A.R.V.I.S. directive, pick photo, or ask…</string>
+    <string name="status_standby">STANDBY</string>
+    <string name="status_listening">LISTENING</string>
+    <string name="status_thinking">PROCESSING</string>
+    <string name="status_speaking">SPEAKING</string>
+    <string name="cd_arc_core">Tap to start or stop voice command</string>
+    <string name="cd_send_command">Send command to Jarvis</string>
+    <string name="cd_pick_vision_photo">Analyze photo with Jarvis Vision AI</string>
+    <string name="cd_toggle_tts">Toggle Jarvis voice reply</string>
+    <string name="cd_toggle_live_talk">Toggle real-time continuous voice conversation</string>
+    <string name="cd_read_screen">Read current screen content with Jarvis</string>
+    <string name="cd_clear_history">Clear conversation feed</string>
+    <string name="cd_replay_voice">Speak this response aloud</string>
+    <string name="cd_copy_code">Copy Kotlin code snippet</string>
+    <string name="cd_test_command">Run command in HUD</string>
+</resources>

@@ -1,0 +1,8 @@
+{
+  "name": "Remix Jarvis AI",
+  "description": "Bilingual Hindi and English AI voice assistant with hands-free speech, smart device commands, and custom automation routines.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
